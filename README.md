@@ -3,7 +3,7 @@
 - If the output of any model is "unk", you can replace it with blank or "".
 - How to run the script: 
  1. Make sure you have the CRF++ toolkit installed and properly set up in your environment.
- 2. Train the POS, Chunk, and Morphological models using the training data for Hindi language and save the model files.
+ 2. Use the saved POS, Chunk, and Morphological models and store them in the current directory.
  3. Prepare the input folder with raw sentences that you want to process.
  4. Run the script using the following command: 
     ```
